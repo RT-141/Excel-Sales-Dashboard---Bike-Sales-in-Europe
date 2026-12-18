@@ -50,7 +50,7 @@ Key Insights:
 
 **Correlations:** Total Revenue and Total Profit give a correlation value of 0.99, indicating that there is a very strong positive correlation. Profits increase as revenues from bike sales increase. There is also an indication of a slight decrease in both values in 2016.
 
-**Top Sales Predictors:** Identified Age Group, Country, Customer Gender and Product Category as the strongest predictors of customer bike purchases. Customers who were in the Youth and Seniors categories more likely to purchase a bike compared to Adults and Young Adults. 
+**Top Sales Predictors:** Age Group, Country, Customer Gender and Product Category were identified as the strongest predictors of customer bike purchases. Customers who were in the Youth and Seniors categories more likely to purchase a bike compared to Adults and Young Adults. 
 
 **Overall Performance:** Total revenue is $84 million and the total profit is $32 million with an overall profit margin of 37%. More sales revenue was generated in December, May, and June compared to other months.
 
